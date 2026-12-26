@@ -4,6 +4,16 @@
 
 </div>
 
+I'm Avika Nigam, a BCA student at PSIT Kanpur and Founder & Team Lead of [SaarthiX Healthcare](https://saarthixhealthcare.vercel.app/). I work with Python for machine learning experiments and TypeScript for web applications. I'm looking for a remote internship in applied ML, Python or software development.
+
+## Selected work
+
+| Project | What to explore | Stack |
+| --- | --- | --- |
+| [SaarthiX Healthcare](https://github.com/avikanigam01/SaarthiX) | A rural healthcare coordination prototype that connects facility discovery with referral workflows. [Open the demo](https://saarthixhealthcare.vercel.app/) | React, TypeScript, Supabase, Tailwind CSS |
+| [Hospital Triage](https://github.com/avikanigam01/AI-Hospital-Triage-Health-Assistant) | Two classification tasks in a Streamlit prototype. The [Codex-assisted evaluation branch](https://github.com/avikanigam01/AI-Hospital-Triage-Health-Assistant/tree/evaluation-holdout-ci) compares forests with majority baselines on synthetic data only. [View test run](https://github.com/avikanigam01/AI-Hospital-Triage-Health-Assistant/actions/runs/51922281798) | Python, scikit-learn, pandas |
+| [Career Compass](https://github.com/avikanigam01/Career_Compass_WebApp) | An interactive app for exploring possible career paths. | Python, Streamlit |
+
 <br/>
 
 <div align="center">
@@ -16,15 +26,6 @@
 <img src="https://raw.githubusercontent.com/avikanigam01/avikanigam01/main/svg/stack.svg?v=1" alt="Technology toolkit" width="100%"/>
 </div>
 
-## 🚀 Featured Projects
-
-| Project | What it is | Built with |
-|:--|:--|:--|
-| **[SaarthiX](https://github.com/avikanigam01/SaarthiX)** | AI-powered rural healthcare coordination platform: connects underserved communities with appropriate healthcare facilities, supports urgency-based patient routing and streamlines referrals. | React · TypeScript · Supabase · Tailwind CSS |
-| **[Career Compass](https://github.com/avikanigam01/Career_Compass_WebApp)** | A career exploration app that helps users discover potential career paths. | Python · Streamlit |
-| **[Hospital Triage](https://github.com/avikanigam01/AI-Hospital-Triage-Health-Assistant)** | A machine-learning project exploring patient triage and department prediction. | Python · Streamlit · Scikit-learn |
-| **Mindful Password Generator** | A Python project focused on generating passwords with security in mind. | Python |
-| **[More Projects →](https://github.com/avikanigam01?tab=repositories)** | Everything else I'm experimenting with. | Python · AI/ML |
 
 <br/>
 
